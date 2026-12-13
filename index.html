@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Johncash Live</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff304f'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='white' font-family='Arial' font-size='22' font-weight='700'%3EJC%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">JC</span>
+          <span>JOHNCAST</span>
+        </div>
+        <div class="live-status" id="liveStatus">
+          <span class="status-dot"></span>
+          <span id="statusText">Offline</span>
+        </div>
+      </header>
+
+      <section class="stage">
+        <div class="video-wrap">
+          <video id="video" autoplay playsinline muted></video>
+          <div class="video-empty" id="videoEmpty">
+            <div class="empty-icon">▶</div>
+            <p>Ready to go live</p>
+          </div>
+          <div class="video-badge" id="viewerCount">1 viewer</div>
+        </div>
+
+        <aside class="chat-panel">
+          <div class="chat-heading">
+            <h1>Live chat</h1>
+            <span id="onlineCount">1 online</span>
+          </div>
+          <div class="messages" id="messages">
+            <div class="message system">
+              <span>Welcome to the stream</span>
+            </div>
+          </div>
+          <form class="chat-form" id="chatForm">
+            <input id="chatInput" maxlength="280" placeholder="Say something..." autocomplete="off" />
+            <button type="submit" aria-label="Send message">➤</button>
+          </form>
+        </aside>
+      </section>
+
+      <section class="controls" aria-label="Stream controls">
+        <button class="control" id="micButton" type="button" title="Toggle microphone">
+          <span class="control-icon">🎙</span>
+          <span>Mic</span>
+        </button>
+        <button class="control" id="cameraButton" type="button" title="Toggle camera">
+          <span class="control-icon">📷</span>
+          <span>Camera</span>
+        </button>
+        <button class="go-live" id="goLiveButton" type="button">Go live</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
